@@ -1,12 +1,13 @@
 ﻿{
-    "version":  "2.0.70",
-    "releaseDate":  "2026-11-27",
+    "version":  "2.0.71",
+    "releaseDate":  "2026-11-30",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "465e84c5df31c828f20bb3414791b2124b1b8b572f6dacad39df3b3a816f66b4",
-    "signature":  "df0uTUtBeekT+fVuabzh1JaZ1Ma/7ZTRe0bbUK1OfdLBgnTAa/6FrX+fvkMCv2YHtfu8rfxp2WWaY2UQKt8ykcS7MArI6KGPno1e0j/O8/Bo1p7lciDStqIrIqHEUoTSdb+po/slduEAll3BnqXa4o0YXdEkBdg19LGh5iFCYfxcEVePRbg06vp5wp4zbaNvBUGsK9kcdVdxNbL3kzTesQzAeiozdq+GKsOykAemGszLXcefpzyhkHf0v5P1GW7OdQ7rCo+ADPwVU/xE0B0Zx5643uod3Iv35p5sz683UMQpwke2XeCk5vihe2sDJWrAr6MH7lNuT42bWFX4NeV9dg==",
+    "sha256":  "043ac0666c0363c232311e92a9bf87fc8afc243b68ce08f8733c091787fef947",
+    "signature":  "Hl7h9nN6ktV1T7ot1dGCi0DW4CeyMr5uMCJCt9nMStmfrEJ71J4dCnxy4OJv+aID8yp28UHHn9C619cGoIzII0ld25EAyQrhrw3q59SVDQSLqjzhRCwYimF/mMoNIm7G3lgNoVQSf72e67ROpRWAXwZD/JRkfXW8zBPjY7DljLUtU73eFbzWXzjakZRTkOc5y1dXPgSbfkapjCbI7bKgFsjX/d8EUbraUWxdJdT2LvT7GS192uttE5MZEC74G8Qjkj8sKw3JvtSVaKGrhIKvsPHZNKWdysKgsE50kFJGvTg0BwbN0j6kP1UCx8mIwfftoyRI9GUq4DbizEELby+1Iw==",
     "changes":  [
-                    "Cập nhật tính năng tính thép (bản sửa đóng gói kèm form mẫu Excel thep.xlsx)",
-                    "Nhúng sẵn form mẫu thep.xlsx vào gói cài đặt \u0026 DLL để xuất Excel trên mọi máy người dùng",
-                    "Hỗ trợ xuất Excel kẻ viền 3x3 D-E-F, công thức sống B-H-L, nhiều vùng rải Q..AO và Row Group"
+                    "Nang cap tinh nang tinh thep: do dai rai lien tuc, quet vung rai CAD, doi xung x2 va do 2 diem L1/L2/L3",
+                    "Ho tro nhap bieu thuc toan hoc tren TextBox va DataGrid, luu cong thuc goc xuat Excel",
+                    "Bo sung chon ty le ban ve va lay ty le tu Dim, ghi nho theo cau kien",
+                    "Sua loi DialogResult khi do CAD, tu cuon cuoi bang doan rai va ke thua khoang cach a"
                 ]
 }
