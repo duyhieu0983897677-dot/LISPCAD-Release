@@ -1,13 +1,13 @@
 ﻿{
-    "version":  "2.0.71",
-    "releaseDate":  "2026-11-30",
+    "version":  "2.0.72",
+    "releaseDate":  "2026-12-02",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "043ac0666c0363c232311e92a9bf87fc8afc243b68ce08f8733c091787fef947",
-    "signature":  "Hl7h9nN6ktV1T7ot1dGCi0DW4CeyMr5uMCJCt9nMStmfrEJ71J4dCnxy4OJv+aID8yp28UHHn9C619cGoIzII0ld25EAyQrhrw3q59SVDQSLqjzhRCwYimF/mMoNIm7G3lgNoVQSf72e67ROpRWAXwZD/JRkfXW8zBPjY7DljLUtU73eFbzWXzjakZRTkOc5y1dXPgSbfkapjCbI7bKgFsjX/d8EUbraUWxdJdT2LvT7GS192uttE5MZEC74G8Qjkj8sKw3JvtSVaKGrhIKvsPHZNKWdysKgsE50kFJGvTg0BwbN0j6kP1UCx8mIwfftoyRI9GUq4DbizEELby+1Iw==",
+    "sha256":  "bfcf7659580a067ea2a66509f85dfcb94eeb9d6b0075aac240a5a70217bdafec",
+    "signature":  "JoSPjqnx6zYxUhgBPxsc6eUYUuZ97YuMXbHUV/HgkXU7+MvsvN7d4kA4wnZ83PPV7C6AB55sDarwMGt0cE80679m4ncAQ9s1lyBy+8KHDFEBq0e1RsXE/fs9/ExJ2q+xO6QcLAfQr6Y8f+rjEO00EDsGD4yXKTSHQ4R7mSoj/QOMKMkMBFLWKBqDNc1Ntxjy0zVeMJJIr7gZIKJhxtf02HyYGEeuR0BIxW8hT5BaLKxOSlJ0nu3UuiymvgGoR2owzDjpzxzkGc6IwR8Ep7XR3b5qPiYLlR6CSFHmhX3/D4EhyzmSfZPrJ3cLn9x0QFnWsJnVioTtdG6wZiHN7uE6HA==",
     "changes":  [
-                    "Nang cap tinh nang tinh thep: do dai rai lien tuc, quet vung rai CAD, doi xung x2 va do 2 diem L1/L2/L3",
-                    "Ho tro nhap bieu thuc toan hoc tren TextBox va DataGrid, luu cong thuc goc xuat Excel",
-                    "Bo sung chon ty le ban ve va lay ty le tu Dim, ghi nho theo cau kien",
-                    "Sua loi DialogResult khi do CAD, tu cuon cuoi bang doan rai va ke thua khoang cach a"
+                    "Hoan thien Tab Thep San: Block VK_BLOCK_KHTCTSH font VK_STANDARD, nhieu vung rai \u0026 Sua chi tiet Non-Modal",
+                    "Bo sung Thep Mu San 6 mau Dark Blueprint, tu tinh L/4 lam tron 50mm va Doc Polyline",
+                    "Dong bo Mau004/Mau003/Mau001 xuat Excel cot D-E-F va tru BV theo tung mau thep mu",
+                    "Sua tinh tien nhay o san, ve dung chieu dai tung chan be va bo cuc DataGrid cuon doc"
                 ]
 }
