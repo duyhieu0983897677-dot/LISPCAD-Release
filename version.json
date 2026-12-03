@@ -1,13 +1,10 @@
 ﻿{
-    "version":  "2.0.72",
-    "releaseDate":  "2026-12-02",
+    "version":  "2.0.73",
+    "releaseDate":  "2026-12-03",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "bfcf7659580a067ea2a66509f85dfcb94eeb9d6b0075aac240a5a70217bdafec",
-    "signature":  "JoSPjqnx6zYxUhgBPxsc6eUYUuZ97YuMXbHUV/HgkXU7+MvsvN7d4kA4wnZ83PPV7C6AB55sDarwMGt0cE80679m4ncAQ9s1lyBy+8KHDFEBq0e1RsXE/fs9/ExJ2q+xO6QcLAfQr6Y8f+rjEO00EDsGD4yXKTSHQ4R7mSoj/QOMKMkMBFLWKBqDNc1Ntxjy0zVeMJJIr7gZIKJhxtf02HyYGEeuR0BIxW8hT5BaLKxOSlJ0nu3UuiymvgGoR2owzDjpzxzkGc6IwR8Ep7XR3b5qPiYLlR6CSFHmhX3/D4EhyzmSfZPrJ3cLn9x0QFnWsJnVioTtdG6wZiHN7uE6HA==",
+    "sha256":  "5336f3d7f7e847f08c98f5b9eab6f2554ade2c8e39518b15f128440b75cca8d3",
+    "signature":  "eKRinEhyktfLyTeNhOEKSCbFo8FA+dTzMR40UTxMP5hi3JT9LDpChdqt2LLQtburx2AEzhwD2ePZXBXurSAAmMbW+RsX9tQjsx+1RLmcXuZdXHYJ9zk7VIhxzzu/QmC4imHIWvDbv6Ks02M33yauCCbsP+dD7wtj/klT+2FGS2O9NoycvtdN8p1c/2yeCJObi20hgiZT2oe1x5uGEjCLvE6R5c8ezUnByODc99zkdZdYigLir9Ymr3sWtLrVppgqlaCRhY/CH6/WvLBtQq7Y7YtlLQjebG5q44uJEmYYyl6PRZm7R+guk4t5ezQcz1SKdRz51qBn58FGIczLzaOf/g==",
     "changes":  [
-                    "Hoan thien Tab Thep San: Block VK_BLOCK_KHTCTSH font VK_STANDARD, nhieu vung rai \u0026 Sua chi tiet Non-Modal",
-                    "Bo sung Thep Mu San 6 mau Dark Blueprint, tu tinh L/4 lam tron 50mm va Doc Polyline",
-                    "Dong bo Mau004/Mau003/Mau001 xuat Excel cot D-E-F va tru BV theo tung mau thep mu",
-                    "Sua tinh tien nhay o san, ve dung chieu dai tung chan be va bo cuc DataGrid cuon doc"
+                    "Ho tro nhieu bang san doc lap (nut +) va hop thoai chon Hang muc / Cau kien dich khi day sang Tab 1,Nang cap duong khoang rai sang AlignedDimension 2 mui ten Magenta (VK_RAI_THEP), tu tru 2x50mm,Tu dong nang cap Line/Polyline cu sang AlignedDimension khi bam Quet Sync CAD,Tu dong tinh, tru vung giao thep mu vuong goc va cong don Thep Cau Tao vao CT-X / CT-Y"
                 ]
 }
