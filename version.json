@@ -1,10 +1,12 @@
 ﻿{
-    "version":  "2.0.73",
-    "releaseDate":  "2026-12-03",
+    "version":  "2.0.74",
+    "releaseDate":  "2026-12-04",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "5336f3d7f7e847f08c98f5b9eab6f2554ade2c8e39518b15f128440b75cca8d3",
-    "signature":  "eKRinEhyktfLyTeNhOEKSCbFo8FA+dTzMR40UTxMP5hi3JT9LDpChdqt2LLQtburx2AEzhwD2ePZXBXurSAAmMbW+RsX9tQjsx+1RLmcXuZdXHYJ9zk7VIhxzzu/QmC4imHIWvDbv6Ks02M33yauCCbsP+dD7wtj/klT+2FGS2O9NoycvtdN8p1c/2yeCJObi20hgiZT2oe1x5uGEjCLvE6R5c8ezUnByODc99zkdZdYigLir9Ymr3sWtLrVppgqlaCRhY/CH6/WvLBtQq7Y7YtlLQjebG5q44uJEmYYyl6PRZm7R+guk4t5ezQcz1SKdRz51qBn58FGIczLzaOf/g==",
+    "sha256":  "c806ed0e8bebdb01e421bd9a4858a20c73ae0542bb6f37fd95d8204ee68ad2f8",
+    "signature":  "hdf6Np4lasTfL2qVVM2F5UGDBVSyEFJ19wT64tCnykrezohpeH86CckpNOVmHsMQh7F0vGAsbZabBgs+Fpb4yyrIzmdi+XYC7Z9XZJbmhHJ6MsiqtifjR7480NhpXPEERqGAzMyxjDTNheHHCoO34sf6rfXRxPZeHeCN8qvho8mQmj95nRNwP7rBb0I4GWBPYrxkBPEriuIRb0MBfp4UQbjWKmsFkxCc/creqqsILKnPLmGhVubYx7W7qZi7ASeEOuah46VcQwsb/XgCG1Zz/3cIGGujkpnML9Fridg1OyXZlr4taFSC+td51wk/OJzDF4liPLdOJaAfgez3pk6dIw==",
     "changes":  [
-                    "Ho tro nhieu bang san doc lap (nut +) va hop thoai chon Hang muc / Cau kien dich khi day sang Tab 1,Nang cap duong khoang rai sang AlignedDimension 2 mui ten Magenta (VK_RAI_THEP), tu tru 2x50mm,Tu dong nang cap Line/Polyline cu sang AlignedDimension khi bam Quet Sync CAD,Tu dong tinh, tru vung giao thep mu vuong goc va cong don Thep Cau Tao vao CT-X / CT-Y"
+                    "Slab Rebar: tu dong xoay thanh thep mu va block VK_BLOCK_KHTCTSH vuong goc duong rai (R1, R2)",
+                    "VKTHEP: tai cau truc giao dien Thanh dieu khien doc 340px + Cua so Bang Thong Ke non-modal dong bo 2 chieu",
+                    "VKTHEP: sua ComboBox toi (#1E293B), them Bang tom tat 3 cot cho Tab 1 \u0026 Tab 2, ComboBox + Blueprint mau mu 290x110"
                 ]
 }
