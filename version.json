@@ -1,12 +1,13 @@
 ﻿{
-    "version":  "2.0.75",
-    "releaseDate":  "2026-12-04",
+    "version":  "2.0.76",
+    "releaseDate":  "2026-12-05",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "e977bfceca6945ca251d24f7c7dc5aa5726f99f2bf9c4907ac2d4e8349c82891",
-    "signature":  "WHi4HbkJvPoQKf3DqQfjW85eUk1xnYol6JEt3v4GNYgQsV2poFp+lK6+RMPwm3p4P+eKNyBFqPR15We3u32KG95l/tsn5XEW01do4WX3mgBSKPuG+WhB5cptEfOrzFqN7BsjjQT+iFiRdnKJCU+iXTGC1TQQo+h5QR0/5BIZhulx2gItLbcAbXtI/PTJzTatIyCf1tNOsjI9FPl+EyPJQsakxhc+oqA5xPBrbaXIChYxbwY84TnGpyaTHM00kTI73qQkmAGbsa2f61SFsbBvetO2blIP8HPhPb4344uKIlDmLmKbf8gMAlS+Vyizzyf1CsQEvd8VE2sOxDMPaYQloA==",
+    "sha256":  "cac4ec2796a03d5b64598852df98e430fd49b26981643b166946a2baf04a71a7",
+    "signature":  "mHlDxtFQQ4lTr3SXl2p00/zZQ0MvmuLqktQVPG5tQpxoAov9ISDyAZiCc3jqySkzBISW5Iv80bb2f3SINcREZ8ZZ+Db+2v0CRc3BIqP7eiJhQgYQu/oIZ+LYn4YpCwpLU6Yp/KiIMZShFuUyus1eFnqtQJNoCDG60j+n6UEb6MpNZG7faLX7xeacaNLyLvcoC8Vh3iLfOJ98gQPQZ0e+hYW77j/BexJAMORex/8VkmSa/FfrjqERQTR3klF3XfUYb9AcKjHD1s/F/XFJA0PpR9STbmFNiTUduwdjSJzrzRbGfJ9PS/vAtfe/Xe1aV90y6/m7o9jSMMY8kgBC0Mn6Mg==",
     "changes":  [
-                    "Slab Rebar: nang cap Dark Blueprint (dam 4 phuong + cham do P1..P6) va quy trinh pick CAD 4/5/6 diem cho 6 mau thep mu, uu tien b_dam_thuc cho CT-X/CT-Y",
-                    "Slab Rebar: net dut DASHED2 cho layer VK_SAN_RAI / DimStyle VK_RAI_THEP, LinetypeScale=25/scale va gach chan vuong goc dau mui ten",
-                    "VKTHEP: sua loi gop nham Hang muc trung ten khi xuat Excel, them hop thoai chon Hang muc/Cau kien xuat Excel va chuc nang Doi ten/Xoa Bang san Tab 2"
+                    "Slab Rebar: tu dong tinh LinetypeScale net dut DASHED2 (VK_SAN_RAI) theo ty le ban ve va chieu dai rai, dong bo *D khi Quet Sync CAD",
+                    "VKTHEP: them tinh nang Thep San Mai Xien 2 muc (goc doc mac dinh o Bang san va che do ap dung tung thanh), dong bo CT-X/CT-Y va sua loi chon Hang muc moi trong",
+                    "VKTHEP: sua loi xuat Excel co chon loc va loi ROUND(...).0) cua thanh mai xien, them DatCongThucAnToan va tu phuc hoi chuoi cu",
+                    "Core \u0026 VKTHEP: sua loi AutoCAD van hoi luu khi tat du da bam Ctrl+S (tranh lam ban DBMOD sau QSAVE, LostFocus va chuyen bang san)"
                 ]
 }
