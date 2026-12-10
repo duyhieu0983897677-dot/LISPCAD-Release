@@ -1,12 +1,10 @@
 ﻿{
-    "version":  "2.0.77",
+    "version":  "2.0.78",
     "releaseDate":  "2026-12-10",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "f8a54813f4523ac4ffb31140099f5ab6054d4b8d62099e8c0d66250bc6a1b976",
-    "signature":  "XUvvR36yzYbM36w9DLGKxpBKXo85NfyynDuZbawVzq+DAlhkrmTsBGnonmX4U0C3neTgS7QQkLgjbCFyU+dJpPRBIdZ0Ww1zjIVEweajnaXpSYvrvCeuNaVG1Te++TQU01Lr9RUlyVHnoylu+RSDRWCsF6p1iNtt6tGqSUDxNu5JgYyjB1xXmZ1lnJGY9wmB2kUSU3DuNMlb8BW0atfpG7NgT/pKA/I8hsaeqK0ZUKvwGFbVC2UqEbuWsoNqQrsTWELCl2Ql3QtSAPNUGt+3MI6dahKQE7ZZ0U4F8d0lVnUgMEiiAOm5ap8nWnSy0layHvTxwu45t6R0lU5n3cwDDQ==",
+    "sha256":  "5f1f66a88ea9610ec2b094ee60909593d97409b8fe74f255efafe2d58a61b8c1",
+    "signature":  "bJKmRxufUg8cVnMb1jYkm0r5NSHm8QCwJv3azDemv1ORA1pxlt/YW5RNfRFuKs1JxwieY384cst+CsbNXW2cuSV+7hjkNnnE+1H3Y+i5lW/q8uUB2yCKMun5VqA2G9lyqQIQKPdcEGcHGg/U477BwnLyxMZ8OuZuRvpkg9lujz6fVFU7IdYOzW5u9Jm9FAGrE4a281yyoOL9TBoTIhy9ufvtQ6GzHrYnFm2ApGlEaXtLClG3owQlU/X9ftcAkgZDi7MK8tJg8uDj4lMa/ciLn4SBAB7o3AeyzlMK7vbuM2wOHPXnk+o87aHccdV03gHUx37z6tl52I2+/o9uSYxyCg==",
     "changes":  [
-                    "Boc khoi luong \u0026 VKTHEP: tich hop Bo tru tuong (VKVETUONG) va Lanh to (VKVELANHTO) tu dong theo nhip tuong, giang tuong, tru chiem cho \u0026 day thep sang VKTHEP",
-                    "Ban ve CAD: nang cap khung nhan tuong 2x2 va MLeader dong khung rieng cho tung Bo tru / Giang tuong",
-                    "Dang ky ban quyen: sua loi ket noi HTTPS (TLS 1.2, redirect/proxy), hien thi chi tiet loi, doi mau chu nut gui va them nut Copy thong tin gui Zalo"
+                    "Dang ky ban quyen \u0026 dung thu: sua dut diem loi treo Timeout khi chuyen huong 302 Google Apps Script (HttpWebRequest, Expect100Continue=false, KeepAlive=false, tu xu ly redirect), xoa nut Zalo du phong va cai thien mau chu nut gui"
                 ]
 }
