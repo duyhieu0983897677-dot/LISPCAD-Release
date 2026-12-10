@@ -1,10 +1,10 @@
 ﻿{
-    "version":  "2.0.78",
-    "releaseDate":  "2026-12-10",
+    "version":  "2.0.79",
+    "releaseDate":  "2026-12-11",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "5f1f66a88ea9610ec2b094ee60909593d97409b8fe74f255efafe2d58a61b8c1",
-    "signature":  "bJKmRxufUg8cVnMb1jYkm0r5NSHm8QCwJv3azDemv1ORA1pxlt/YW5RNfRFuKs1JxwieY384cst+CsbNXW2cuSV+7hjkNnnE+1H3Y+i5lW/q8uUB2yCKMun5VqA2G9lyqQIQKPdcEGcHGg/U477BwnLyxMZ8OuZuRvpkg9lujz6fVFU7IdYOzW5u9Jm9FAGrE4a281yyoOL9TBoTIhy9ufvtQ6GzHrYnFm2ApGlEaXtLClG3owQlU/X9ftcAkgZDi7MK8tJg8uDj4lMa/ciLn4SBAB7o3AeyzlMK7vbuM2wOHPXnk+o87aHccdV03gHUx37z6tl52I2+/o9uSYxyCg==",
+    "sha256":  "39a1aaea4a16eaa959fcb6e16458dd8fc2f51d4759a9ab0a3cc24e6681609238",
+    "signature":  "KACx04ExT9scTIuh33ou7urouUDcfsLnRNgmyKEIrMH9/3dCXMNX8IC9Z545JHp9ho/h8ztpWmFpDlxhgjc0U3NTx9VFmJLzTA+ZRucPJVh3bxTqJwlz8pZCVPaptgCVrPP2wYlyD3Oz2WqoAt1MrAXnILwkMXOY49kvEII8c+auKKARscVNri4GT4Sg6TS7vEGsLr4bCd+3v9K9Gj3g27O9jdcWHbgy0vw0vXcxPxPBnwd/EUEQ/YjF6GNuA6rOv24uANw41f9qASxdbwu9Xwl/UInV43ucPB92lKDC0wNoUXLFNqFRrN16cecjBHEWkXx2xJe7oxHb/fhmfeC1vQ==",
     "changes":  [
-                    "Dang ky ban quyen \u0026 dung thu: sua dut diem loi treo Timeout khi chuyen huong 302 Google Apps Script (HttpWebRequest, Expect100Continue=false, KeepAlive=false, tu xu ly redirect), xoa nut Zalo du phong va cai thien mau chu nut gui"
+                    "Dang ky dung thu \u0026 kich hoat (FormKichHoatWindow): dong bo chuan GiaoDienChung.ChuanBiCuaSo, hien thi chi tiet loi ket noi (WebException.Status / InnerException) va bao ve khoi phuc trang thai nut bang try-finally"
                 ]
 }
