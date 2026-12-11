@@ -1,10 +1,11 @@
 ﻿{
-    "version":  "2.0.79",
-    "releaseDate":  "2026-12-11",
+    "version":  "2.0.80",
+    "releaseDate":  "2026-12-12",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "39a1aaea4a16eaa959fcb6e16458dd8fc2f51d4759a9ab0a3cc24e6681609238",
-    "signature":  "KACx04ExT9scTIuh33ou7urouUDcfsLnRNgmyKEIrMH9/3dCXMNX8IC9Z545JHp9ho/h8ztpWmFpDlxhgjc0U3NTx9VFmJLzTA+ZRucPJVh3bxTqJwlz8pZCVPaptgCVrPP2wYlyD3Oz2WqoAt1MrAXnILwkMXOY49kvEII8c+auKKARscVNri4GT4Sg6TS7vEGsLr4bCd+3v9K9Gj3g27O9jdcWHbgy0vw0vXcxPxPBnwd/EUEQ/YjF6GNuA6rOv24uANw41f9qASxdbwu9Xwl/UInV43ucPB92lKDC0wNoUXLFNqFRrN16cecjBHEWkXx2xJe7oxHb/fhmfeC1vQ==",
+    "sha256":  "d816dd9201e0f118cd078ca8b7512c963471d26683ffe38c43fb2e5b35ddc534",
+    "signature":  "MdVUJ7+Mv7cwWOJh3TLE9OPkR7CF8syWceJsYcTSnkTzzJj5aFJFJhjywp6R+4Y3COFiZKrGyMPD+bLtewu9iehuN3pJ351xE7N/IU2tfWrqa5Beeh9Kt0n6A6xlTwAZTA8UW/juHa0DyLY/wXklwzOKKrehECnWVNDapxL0gtYows/bi6h7UlAVHr6bWoHJMor/e4ZSQZ6lIfvd+dcrDIcugpqeMk17I4wfF/VTOrOeGqCS31hfHA1sUj2ZPIuNIUnyfht+UjEngsnfuof4oKKYh1Ja6V/uMmiRSIFykVHPvFJccJHa/HhHKJ+VE1Bq9C4YluHm88jhXUotGaEu7g==",
     "changes":  [
-                    "Dang ky dung thu \u0026 kich hoat (FormKichHoatWindow): dong bo chuan GiaoDienChung.ChuanBiCuaSo, hien thi chi tiet loi ket noi (WebException.Status / InnerException) va bao ve khoi phuc trang thai nut bang try-finally"
+                    "Ra mat module Ket cau 2D/3D (VK3D): he truc, tach mat bang tang, cat giao Z thuc, DrawJig, dong bo CAD, thep dam/cot/mong/san va kiem tra 3D",
+                    "Go han cung 31/12/2026, boc ban quyen RSA cho KetCau3D + ToolCad + cua so dang mo va chong lui dong ho he thong"
                 ]
 }
