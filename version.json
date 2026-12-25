@@ -1,11 +1,15 @@
 ﻿{
-    "version":  "2.0.80",
-    "releaseDate":  "2026-12-12",
+    "version":  "2.0.81",
+    "releaseDate":  "2026-12-26",
     "downloadUrl":  "https://github.com/duyhieu0983897677-dot/LISPCAD-Release/raw/main/VK_QuanLyKhoiLuong_v2.0.zip",
-    "sha256":  "d816dd9201e0f118cd078ca8b7512c963471d26683ffe38c43fb2e5b35ddc534",
-    "signature":  "MdVUJ7+Mv7cwWOJh3TLE9OPkR7CF8syWceJsYcTSnkTzzJj5aFJFJhjywp6R+4Y3COFiZKrGyMPD+bLtewu9iehuN3pJ351xE7N/IU2tfWrqa5Beeh9Kt0n6A6xlTwAZTA8UW/juHa0DyLY/wXklwzOKKrehECnWVNDapxL0gtYows/bi6h7UlAVHr6bWoHJMor/e4ZSQZ6lIfvd+dcrDIcugpqeMk17I4wfF/VTOrOeGqCS31hfHA1sUj2ZPIuNIUnyfht+UjEngsnfuof4oKKYh1Ja6V/uMmiRSIFykVHPvFJccJHa/HhHKJ+VE1Bq9C4YluHm88jhXUotGaEu7g==",
+    "sha256":  "95725420270acb3d1d3683a2b20220b1a2100c8a02a6a242ae91b284eb1e2949",
+    "signature":  "R126IPKFlBOK15+tnwJQwKJurEjquoe0typ/fbmU0WNSJeQr/PorTh9mU91II2PQWNMdwc3CigEPNd14YmjfFSebWHijuvvJrK7y4xkG/HNV6dxqceG1PeVNDW4KEj3+xBOdarwHFOioVJYQ5xlp/NIG7YEtk7rJaE8fpFC/YzL48w8+m9Fk9s5ICKjsysEEEMoiHhUZdH/9PUDcejGYEqWHkOQFCQgWNJaaNuVNiXgjI+XZR9Ffqe34WTXkl9llZ9+LUSe9uJAJt/SnIQssShabeLGGHbj4oLigG8CgWPsmnV8v85PiLVXDFFFmjSmRgyyIuWIqVBtTpg7UJTPP9A==",
     "changes":  [
-                    "Ra mat module Ket cau 2D/3D (VK3D): he truc, tach mat bang tang, cat giao Z thuc, DrawJig, dong bo CAD, thep dam/cot/mong/san va kiem tra 3D",
-                    "Go han cung 31/12/2026, boc ban quyen RSA cho KetCau3D + ToolCad + cua so dang mo va chong lui dong ho he thong"
+                    "Giao diện xám than dễ đọc cho Bảng thống kê và Thép sàn.",
+                    "Xuất Excel có bước xác nhận đích và báo cáo theo đầu mục. Hệ số trống tính là 1, số 0 giữ nguyên.",
+                    "Dọn rác CAD hiển thị tác động khối lượng trước khi nối lại hoặc đăng ký dòng.",
+                    "Thép sàn tách tỷ lệ in, cỡ chữ và hệ số đo. Có xác nhận hệ số lấy từ Dimension.",
+                    "Kết cấu 3D hỗ trợ dầm xiên, sàn mái dốc và trao đổi IFC2x3.",
+                    "Cải tiến Bổ trụ, Giằng tường và Lanh tô, đồng bộ cấu hình với Bóc khối lượng."
                 ]
 }
